@@ -8,12 +8,14 @@
 
 > What engineering students in the UK need beyond the degree: free courses, chartership, placements, research funding, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 26 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 30 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Study for Free](#study-for-free)
 - [Exams & Licensing](#exams--licensing)
+- [Internships & Co-ops](#internships--co-ops)
+- [Research Programs](#research-programs)
 
 ## Study for Free
 
@@ -32,6 +34,26 @@
 - [IStructE Chartered Membership Exam](https://www.istructe.org/training-and-development/membership-exams/chartered-membership-exam/) - Paid; seven-hour structural design exam that, with a Professional Review interview, leads to MIStructE.
 - [ICE Professional Review Preparation](https://www.ice.org.uk/your-career/professional-qualification-support/professional-review-preparation) - Free online sessions on preparing for the ICE Technician and Chartered Professional Reviews.
 - [BCS Chartered IT Professional (CITP)](https://www.bcs.org/membership-and-registrations/get-registered/chartered-it-professional/) - Paid; chartered status for tech professionals, assessed against the CITP standard; MBCS or FBCS required.
+
+## Internships & Co-ops
+
+- [Gradcracker Placements & Internships](https://www.gradcracker.com/search/all-disciplines/engineering-work-placements-internships) - STEM work placements and internships from UK employers, searchable by degree discipline.
+- [Prospects Work Experience and Internships](https://www.prospects.ac.uk/jobs-and-work-experience/work-experience-and-internships/) - Guide to internships, work placements, shadowing and volunteering, with a search for opportunities.
+- [Higherin](https://higherin.com/) - Placements, internships and graduate jobs with student reviews of employers; formerly RateMyPlacement.
+- [Civil Service Summer Internship Programme](https://www.civil-service-careers.gov.uk/fast-stream/fs-summer-internship-programme/) - Eight-week salaried government internship for undergraduates from lower socio-economic backgrounds.
+- [EDT Platinum Placements](https://www.etrust.org.uk/programmes-platinum-placements) - Salaried industry placements, typically 12 months, for school and college leavers and some undergraduates.
+- [Find an Apprenticeship](https://www.gov.uk/apply-apprenticeship) - Official service to search and apply for apprenticeships in England, open to anyone aged 16 or over.
+- [Erasmus+ for UK Higher Education](https://www.gov.uk/government/publications/the-erasmus-programme/erasmus-programme-guidance-for-higher-education-he) - From 2027, funded study periods and traineeships abroad of 2 to 12 months, arranged through your university.
+
+## Research Programs
+
+- [UKRI Studentships](https://www.ukri.org/manage-your-award/support-for-ukri-funded-students/) - How UKRI-funded PhD studentships work: you apply through universities, with minimum stipends set by UKRI.
+- [jobs.ac.uk PhD Search](https://www.jobs.ac.uk/phd) - Search for PhDs, research studentships and professional doctorates, with alerts by email.
+- [Faraday Undergraduate Summer Experience (FUSE)](https://www.faraday.ac.uk/career-development/fuse/) - Eight-week salaried battery research internships for undergraduates with partner research groups.
+- [1851 Industrial Fellowships](https://royalcommission1851.org/fellowships/industrial-fellowships) - Up to £100,000 for science and engineering graduates to do a PhD while employed by a company.
+- [Knowledge Transfer Partnerships Associate Jobs](https://iuk-ktp.org.uk/jobs/) - Graduate roles running an innovation project inside a business, working closely with university academics.
+- [Royal Academy of Engineering Research Fellowships](https://raeng.org.uk/programmes-and-prizes/programmes/uk-grants-and-prizes/support-for-research/research-fellowships/) - Five-year fellowships worth up to £800,000 for engineering researchers, with mentoring and reduced teaching.
+- [IET Postgraduate Research Awards](https://www.theiet.org/impact-society/awards-prizes-and-scholarships/iet-postgraduate-research-awards) - Seven prizes of £2,500 to £10,000 for postgraduate researchers who are IET members, open beyond the UK.
 
 ## Contributing
 
