@@ -8,7 +8,7 @@
 
 > What engineering students in the UK need beyond the degree: free courses, chartership, placements, research funding, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 31 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 3 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
+- [Competitions](#competitions)
 
 ## Study for Free
 
@@ -67,6 +68,16 @@
 - [Student Finance](https://www.gov.uk/student-finance) - Loans and grants for undergraduate tuition and living costs; new rules apply to courses from January 2027.
 - [Postgraduate Master's Loan](https://www.gov.uk/masters-loan) - Government loan towards fees and living costs for a full-time or part-time master's degree.
 - [Postgraduate Doctoral Loan](https://www.gov.uk/doctoral-loan) - Government loan towards fees and living costs for a full-time or part-time doctoral course.
+
+## Competitions
+
+- [Formula Student (IMechE)](https://www.imeche.org/events/formula-student) - University teams from around the world design, build, test and race a single-seat racing car.
+- [IMechE UAS Challenge](https://www.imeche.org/events/challenges/uas-challenge) - Student teams build an autonomous unmanned aircraft for a simulated aid mission and a summer fly-off.
+- [IMechE Railway Challenge](https://www.imeche.org/events/challenges/railway-challenge) - Teams of students, apprentices and graduates test design and technical skills in a live railway event.
+- [IMechE Design Challenge](https://www.imeche.org/events/challenges/design-challenge) - Undergraduate teams design and build a device to a strict technical specification, with finals in London.
+- [Engineering for People Design Challenge (EWB-UK)](https://www.ewb-uk.org/upskill/design-challenges/engineering-for-people-design-challenge/) - Curriculum-based challenge built on real community projects; the 2026/27 partner is EcoSwell in Peru.
+- [UKSEDS National Rocketry Championship](https://ukseds.org/ignition/competitions/national-rocketry-championship/) - Student rocketry contest whose 2026/27 season is the 13th edition, now held over two competition days.
+- [James Dyson Award](https://www.jamesdysonaward.org/) - Design award for engineering and design students and recent graduates, with a national winner per country.
 
 ## Contributing
 
