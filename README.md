@@ -8,7 +8,7 @@
 
 > What engineering students in the UK need beyond the degree: free courses, chartership, placements, research funding, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 3 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 7 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
+- [Professional Bodies](#professional-bodies)
 
 ## Study for Free
 
@@ -78,6 +79,18 @@
 - [Engineering for People Design Challenge (EWB-UK)](https://www.ewb-uk.org/upskill/design-challenges/engineering-for-people-design-challenge/) - Curriculum-based challenge built on real community projects; the 2026/27 partner is EcoSwell in Peru.
 - [UKSEDS National Rocketry Championship](https://ukseds.org/ignition/competitions/national-rocketry-championship/) - Student rocketry contest whose 2026/27 season is the 13th edition, now held over two competition days.
 - [James Dyson Award](https://www.jamesdysonaward.org/) - Design award for engineering and design students and recent graduates, with a national winner per country.
+
+## Professional Bodies
+
+- [Institution of Mechanical Engineers (IMechE)](https://www.imeche.org/) - Mechanical engineering institution; Affiliate membership is free for STEM undergraduates and apprentices.
+- [Institution of Civil Engineers (ICE)](https://www.ice.org.uk/) - Civil engineering institution; student membership is free for civil engineering students and apprentices.
+- [Institution of Engineering and Technology (IET)](https://www.theiet.org/) - Engineering and technology institution with paid student membership, technical networks and registration.
+- [Institution of Chemical Engineers (IChemE)](https://www.icheme.org/) - Chemical engineering body; student membership is free for undergraduates, with no annual fee.
+- [Institution of Structural Engineers (IStructE)](https://www.istructe.org/) - Structural engineering body whose student members get free study texts and online learning resources.
+- [Royal Aeronautical Society (RAeS)](https://www.aerosociety.com/) - Aerospace society; full-time aerospace and aviation students can join free as Student Affiliates.
+- [BCS, The Chartered Institute for IT](https://www.bcs.org/) - Professional body for computing and IT, with paid student membership and the CITP chartered route.
+- [Chartered Institution of Building Services Engineers (CIBSE)](https://www.cibse.org/) - Building services engineering body; membership is free for full-time students on STEM courses.
+- [Royal Academy of Engineering](https://raeng.org.uk/) - Engineering charity that funds scholarships and research fellowships and endorses Global Talent visas.
 
 ## Contributing
 
