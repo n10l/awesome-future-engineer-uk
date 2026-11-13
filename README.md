@@ -8,7 +8,7 @@
 
 > What engineering students in the UK need beyond the degree: free courses, chartership, placements, research funding, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 10 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 13 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,7 @@
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
+- [Jobs & Careers](#jobs--careers)
 
 ## Study for Free
 
@@ -91,6 +92,15 @@
 - [BCS, The Chartered Institute for IT](https://www.bcs.org/) - Professional body for computing and IT, with paid student membership and the CITP chartered route.
 - [Chartered Institution of Building Services Engineers (CIBSE)](https://www.cibse.org/) - Building services engineering body; membership is free for full-time students on STEM courses.
 - [Royal Academy of Engineering](https://raeng.org.uk/) - Engineering charity that funds scholarships and research fellowships and endorses Global Talent visas.
+
+## Jobs & Careers
+
+- [Prospects Engineering and Manufacturing](https://www.prospects.ac.uk/jobs-and-work-experience/job-sectors/engineering-and-manufacturing/) - Sector guide to engineering and manufacturing careers in the UK, with job profiles and graduate jobs.
+- [Science and Engineering Fast Stream](https://www.civil-service-careers.gov.uk/fast-stream/fs-all-schemes/fs-science-engineering-scheme/) - Three-year Civil Service graduate scheme using science and engineering skills to support policy decisions.
+- [Civil Service Jobs](https://www.civilservicejobs.service.gov.uk/csr/index.cgi) - Official site to search and apply for vacancies across UK government departments.
+- [National Careers Service](https://nationalcareers.service.gov.uk/) - Government careers advice with job profiles and information on routes into work.
+- [This is Engineering](https://thisisengineering.org.uk/) - Royal Academy of Engineering site on how to start an engineering career and what engineers actually do.
+- [Nuclear Graduates](https://nucleargraduates.com/) - Two-year graduate programme with three secondments across organisations in the UK nuclear sector.
 
 ## Contributing
 
