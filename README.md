@@ -8,7 +8,7 @@
 
 > What engineering students in the UK need beyond the degree: free courses, chartership, placements, research funding, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 16 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 20 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
+- [Communities & Channels](#communities--channels)
 
 ## Study for Free
 
@@ -101,6 +102,16 @@
 - [National Careers Service](https://nationalcareers.service.gov.uk/) - Government careers advice with job profiles and information on routes into work.
 - [This is Engineering](https://thisisengineering.org.uk/) - Royal Academy of Engineering site on how to start an engineering career and what engineers actually do.
 - [Nuclear Graduates](https://nucleargraduates.com/) - Two-year graduate programme with three secondments across organisations in the UK nuclear sector.
+
+## Communities & Channels
+
+- [EWB-UK Student Chapters](https://www.ewb-uk.org/student-chapters/) - University groups advocating globally responsible engineering through extracurricular activities.
+- [UKSEDS](https://ukseds.org/) - National student space society running a student space conference, rocketry and satellite design contests.
+- [Women's Engineering Society (WES)](https://www.wes.org.uk/) - UK network for women in engineering, with mentoring, job listings and a student poster competition.
+- [WISE](https://wise.theiet.org/) - Organisation, part of the IET, working to unlock opportunity for women in STEM.
+- [Association for Black and Minority Ethnic Engineers (AFBE-UK)](https://www.afbe.org.uk/) - Network offering students and engineers mentoring, career support, programmes and events.
+- [E+T Magazine (IET)](https://eandt.theiet.org/) - Engineering and technology news and features from the IET, including open-access articles.
+- [Ingenia (Royal Academy of Engineering)](https://www.ingenia.org.uk/) - Free magazine of engineering stories, innovation and career Q&As, online or in print.
 
 ## Contributing
 
