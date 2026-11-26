@@ -8,7 +8,7 @@
 
 > What engineering students in the UK need beyond the degree: free courses, chartership, placements, research funding, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 22 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 26 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -23,6 +23,7 @@
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
+- [For International Students](#for-international-students)
 
 ## Study for Free
 
@@ -114,6 +115,18 @@
 - [Association for Black and Minority Ethnic Engineers (AFBE-UK)](https://www.afbe.org.uk/) - Network offering students and engineers mentoring, career support, programmes and events.
 - [E+T Magazine (IET)](https://eandt.theiet.org/) - Engineering and technology news and features from the IET, including open-access articles.
 - [Ingenia (Royal Academy of Engineering)](https://www.ingenia.org.uk/) - Free magazine of engineering stories, innovation and career Q&As, online or in print.
+
+## For International Students
+
+- [UKCISA](https://www.ukcisa.org.uk/) - Charity with advice for international students on visas, fees, working, finances and life in the UK.
+- [Student Visa](https://www.gov.uk/student-visa) - Visa for studying in the UK from age 16; degree-level students can usually stay up to 5 years.
+- [Graduate Visa](https://www.gov.uk/graduate-visa) - Stay and work after graduating: 18 months if you apply from 1 January 2027, or 3 years after a PhD.
+- [Academic Technology Approval Scheme (ATAS)](https://www.gov.uk/guidance/academic-technology-approval-scheme) - Free certificate some non-exempt nationals need before master's or PhD study in certain subjects in the UK.
+- [Global Talent Visa Endorsement (Royal Academy of Engineering)](https://raeng.org.uk/programmes-and-prizes/programmes/international-programmes/global-talent-visa/) - Endorsement route for engineers applying for the UK Global Talent visa as a leader or potential leader.
+- [High Potential Individual Visa](https://www.gov.uk/high-potential-individual-visa) - Work visa for people awarded a qualification by an eligible university in the last 5 years.
+- [Chevening Scholarships](https://www.chevening.org/scholarships/) - Fully funded one-year UK master's degrees for emerging leaders from eligible countries, backed by the FCDO.
+- [Commonwealth Master's Scholarships](https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/) - UK government funding for full-time taught master's study by students from eligible Commonwealth countries.
+- [UK ENIC Statement of Comparability](https://www.enic.org.uk/individuals/statement-of-comparability) - Paid; official comparison of overseas qualifications with UK levels, used for jobs, study and registration.
 
 ## Contributing
 
