@@ -28,6 +28,7 @@
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
 - [For International Students](#for-international-students)
+- [Related](#related)
 
 ## Study for Free
 
@@ -131,6 +132,13 @@
 - [Chevening Scholarships](https://www.chevening.org/scholarships/) - Fully funded one-year UK master's degrees for emerging leaders from eligible countries, backed by the FCDO.
 - [Commonwealth Master's Scholarships](https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/) - UK government funding for full-time taught master's study by students from eligible Commonwealth countries.
 - [UK ENIC Statement of Comparability](https://www.enic.org.uk/individuals/statement-of-comparability) - Paid; official comparison of overseas qualifications with UK levels, used for jobs, study and registration.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 
